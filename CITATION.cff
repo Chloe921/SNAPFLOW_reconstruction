@@ -1,0 +1,35 @@
+cff-version: "1.2.0"
+message: "If you use this reconstruction code in your research, please cite the SNAPFLOW article below."
+title: "SNAPFLOW Reconstruction"
+type: "software"
+authors:
+  - name: "SNAPFLOW Authors"
+repository-code: "https://github.com/Chloe921/SNAPFLOW_reconstruction"
+preferred-citation:
+  type: "article"
+  title: "SNAPFLOW: A Novel Integrated MRI Sequence for Simultaneous Intracranial Vessel and Blood Flow Assessment"
+  authors:
+    - family-names: "Han"
+      given-names: "Zixuan"
+    - family-names: "Wen"
+      given-names: "Shaokang"
+    - family-names: "Chen"
+      given-names: "Yonglin"
+    - family-names: "Li"
+      given-names: "Hongwei"
+    - family-names: "Sun"
+      given-names: "Haozhong"
+    - family-names: "Wu"
+      given-names: "Peng"
+    - family-names: "Chen"
+      given-names: "Zhensen"
+    - family-names: "Zhao"
+      given-names: "Xihai"
+  journal: "Magnetic Resonance in Medicine"
+  year: 2027
+  month: 2
+  volume: 97
+  issue: 2
+  start: 516
+  end: 528
+  doi: "10.1002/mrm.70615"

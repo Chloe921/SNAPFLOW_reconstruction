@@ -1,7 +1,8 @@
 # SNAPFLOW Reconstruction
 
-MATLAB reconstruction code accompanying the SNAPFLOW MRI framework for
-intracranial multi-contrast vascular imaging.
+MATLAB code for reconstructing intracranial vessel and blood flow images from SNAPFLOW MRI data.
+
+[**Paper** · Han et al., *Magnetic Resonance in Medicine*](https://doi.org/10.1002/mrm.70615) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42806868/)
 
 The repository contains reconstruction examples for:
 
@@ -113,8 +114,9 @@ the repository-level MIT License.
 
 ## Citation
 
-If this code contributes to a publication, please cite the associated SNAPFLOW
-article. The final bibliographic citation can be added here after publication.
+If you use this code in your research, please cite the SNAPFLOW paper.
+
+Han Z, Wen S, Chen Y, Li H, Sun H, Wu P, Chen Z, Zhao X. [SNAPFLOW: A Novel Integrated MRI Sequence for Simultaneous Intracranial Vessel and Blood Flow Assessment](https://doi.org/10.1002/mrm.70615). *Magnetic Resonance in Medicine*. 2027;97(2):516–528. [doi:10.1002/mrm.70615](https://doi.org/10.1002/mrm.70615).
 
 ## License
 
